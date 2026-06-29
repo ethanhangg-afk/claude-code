@@ -1,0 +1,8 @@
+{
+  "name": "Med School Application Tracker",
+  "description": "A comprehensive medical school application tracker that syncs with your Gmail to automatically detect and parse status updates, secondary requests, interview invitations, and decision notifications using Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
