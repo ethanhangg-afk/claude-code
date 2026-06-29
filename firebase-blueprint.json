@@ -1,0 +1,56 @@
+{
+  "collections": {
+    "users": {
+      "description": "User profiles and clinical tracking states",
+      "fields": {
+        "email": { "type": "string" },
+        "createdAt": { "type": "string" }
+      },
+      "subcollections": {
+        "applications": {
+          "description": "Medical school application records",
+          "fields": {
+            "id": { "type": "string" },
+            "schoolName": { "type": "string" },
+            "programType": { "type": "string" },
+            "applicationType": { "type": "string" },
+            "status": { "type": "string" },
+            "dateSubmittedPrimary": { "type": "string", "optional": true },
+            "dateReceivedSecondary": { "type": "string", "optional": true },
+            "dateSubmittedSecondary": { "type": "string", "optional": true },
+            "interviewDate": { "type": "string", "optional": true },
+            "decisionDate": { "type": "string", "optional": true },
+            "primaryDeadline": { "type": "string", "optional": true },
+            "secondaryDeadline": { "type": "string", "optional": true },
+            "notes": { "type": "string", "optional": true },
+            "lastUpdated": { "type": "string" }
+          }
+        },
+        "detectedUpdates": {
+          "description": "Interim parsed application updates from connected channels",
+          "fields": {
+            "id": { "type": "string" },
+            "emailId": { "type": "string" },
+            "schoolName": { "type": "string" },
+            "date": { "type": "string" },
+            "subject": { "type": "string" },
+            "snippet": { "type": "string" },
+            "detectedStatus": { "type": "string" },
+            "confidence": { "type": "number" },
+            "status": { "type": "string" },
+            "reasoning": { "type": "string", "optional": true }
+          }
+        },
+        "syncHistory": {
+          "description": "History logs of synchronization operations",
+          "fields": {
+            "id": { "type": "string" },
+            "timestamp": { "type": "string" },
+            "emailsCheckedCount": { "type": "number" },
+            "updatesFoundCount": { "type": "number" }
+          }
+        }
+      }
+    }
+  }
+}
